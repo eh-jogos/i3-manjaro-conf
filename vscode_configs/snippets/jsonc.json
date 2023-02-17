@@ -1,0 +1,52 @@
+{
+	// Place your snippets for jsonc here. Each snippet is defined under a snippet name and has a prefix, body and 
+	// description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the 
+	// same ids are connected.
+	// Example:
+	// \"Print to console": {
+	// 	"prefix": \"log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": \"Log output to console"
+	// }
+	"subtree vscode tasks": {
+		"prefix": "vsc_subtree_tasks",
+		"body": [
+			"// ${1:_REPO_NAME_} as subtree ----------------------------------------------------------------",
+			"// Must be executed just once, before the first pull",
+			"{",
+				"\"label\": \"Add $1 subtree\",",
+				"\"type\": \"shell\",",
+				"\"command\": \"git subtree add --prefix ${2:subtree_folder} ${3:remote_http_url} ${4:remove_branch} --squash\",",
+				"\"problemMatcher\": [],",
+			"},",
+			"{",
+				"\"label\": \"Pull $1 subtree\",",
+				"\"type\": \"shell\",",
+				"\"command\": \"git subtree pull -P $2 $3 $4 --squash\",",
+				"\"problemMatcher\": [],",
+			"}",
+			"// Will create a branch with only the history of the prefixed folder. Useful for pre-visualizing changes made to the",
+			"// subtree before pushing it back to it's origin.",
+			"{",
+				"\"label\": \"Split $1 subtree\",",
+				"\"type\": \"shell\",",
+				"\"command\": \"git subtree split -P $2 -b ${5:branch_name_to_push}\",",
+				"\"problemMatcher\": [],",
+			"},",
+			"// Will first split the history into a new branch like the split task, but instead of generating a local branch",
+			"// it will push it to the original repository, there you can merge it or do whatever",
+			"{",
+				"\"label\": \"Push $1 subtree\",",
+				"\"type\": \"shell\",",
+				"\"command\": \"git subtree push -P $2 $3 $5\",",
+				"\"problemMatcher\": [],",
+			"},",
+			"// END OF $1 as subtree ---------------------------------------------------------",
+		],
+		"description": "vscode tasks for subtrees"
+	},
+}
