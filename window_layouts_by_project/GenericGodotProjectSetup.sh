@@ -82,13 +82,13 @@ autoload -Uz godot
 
 ########### Script Body
 
-# RESET WORKSPACE
+echo "\n########### RESET WORKSPACE ###########\n"
 i3-msg move container to workspace RESET_WORKSPACE
 i3-msg workspace RESET_WORKSPACE
 sleep 1
 
 
-# Open terminals
+echo "\n########### Open terminals ###########\n"
 i3-msg move container to workspace $W2
 i3-msg workspace $W2
 if [ $DUAL_MONITORS = "true" ]
@@ -97,7 +97,7 @@ then
 fi
 cd $WORK_FOLDER/$GODOT_PROJECT_FOLDER
 
-# Open Code
+echo "\n########### Open Code ###########\n"
 sleep 1
 i3-msg workspace $W4
 if [ $DUAL_MONITORS = "true" ]
@@ -111,7 +111,7 @@ do
 done
 
 
-# Open Project folder and workflowy
+echo "\n########### Open Project folder and workflowy ###########\n"
 sleep 1
 i3-msg workspace $W6
 if [ $DUAL_MONITORS = "true" ]
@@ -133,7 +133,7 @@ do
 done
 
 
-# Open Browser and relevant tabs
+echo "\n########### Open Browser and relevant tabs ###########\n"
 sleep 1
 i3-msg workspace $W1
 if [ $DUAL_MONITORS = "true" ]
@@ -142,7 +142,6 @@ then
 fi
 firefox --new-window "https://docs.google.com/spreadsheets/"
 sleep 3
-firefox --new-tab "https://pomodoro-tracker.com/"
 i3-msg layout stacking
 sleep 1
 if [ ! -z "$FIREFOX_TABS" ]
@@ -157,7 +156,7 @@ else
 fi
 
 
-# Open Godot
+echo "\n########### Open Godot ###########\n"
 sleep 1
 i3-msg workspace $W3
 if [ $DUAL_MONITORS = "true" ]
@@ -167,7 +166,7 @@ fi
 
 if [[ -z $ALTERNATE_GODOT ]]
 then
-	godot $GODOT_VERSION -e --path $WORK_FOLDER/$GODOT_PROJECT_FOLDER & 
+	godot $GODOT_VERSION -e --path $WORK_FOLDER/$GODOT_PROJECT_FOLDER &
 else
 	parent_folder=$(dirname $ALTERNATE_GODOT)
 	cd $parent_folder
