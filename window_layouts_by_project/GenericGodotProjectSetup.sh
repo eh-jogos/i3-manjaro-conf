@@ -73,8 +73,8 @@ fi
 WORKFLOWY=/opt/WorkFlowy-x86_64.AppImage
 
 
-MONITOR_LEFT=eDP-1
-MONITOR_RIGHT=HDMI-1-0
+MONITOR_LEFT=eDP-1-1
+MONITOR_RIGHT=HDMI-0
 CURRENT_WORKSPACE="$(i3-msg -t get_workspaces | jq '.[] | select(.focused == true)' | jq .name)"
 
 fpath=( ~/.zfunc "${fpath[@]}" )

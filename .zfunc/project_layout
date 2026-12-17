@@ -23,6 +23,7 @@ function project_layout(){
 			project_name="Github Gameoff 2020"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/GHGO2020-Moonshot//
 			godot_project_folder=Project
+			godot_version="35"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://itch.io/dashboard"
@@ -34,9 +35,11 @@ function project_layout(){
 			project_name="Godot GameJolt API plugin"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/_00_MyToolsAndLibraries/GameJoltApi/
 			godot_project_folder=demo-project
+			godot_version="35"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://app.hacknplan.com/p/126112/"
+			firefox_tabs[2]="https://eh-jogos.codecks.io/"
 
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
@@ -44,11 +47,13 @@ function project_layout(){
 			project_name="DCORS Project"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/DCORS
 			godot_project_folder=dcors-project
+			godot_version="35"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html"
 			firefox_tabs[2]="https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html"
 			firefox_tabs[3]="https://app.hacknplan.com/p/118696/"
+			firefox_tabs[4]="https://eh-jogos.codecks.io/"
 
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
@@ -56,28 +61,19 @@ function project_layout(){
 			project_name="Muto Project"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/ProjetosRafaArrivabene/Muto/
 			godot_project_folder=muto-project
+			godot_version="35"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://app.hacknplan.com/p/144298/"
+			firefox_tabs[2]="https://eh-jogos.codecks.io/"
 
-			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
-			;;
-		"monster_outbreak" | "gm-mo")
-			project_name="Game Muncher's Monster Oubreak Project"
-			project_path=~/WORK_SSD/eh_jogos/Trabalhos/GameMunchers/monster_outbreak
-			godot_project_folder=mo-project
-			godot_path=~/WORK_SSD/eh_jogos/Trabalhos/GameMunchers/monster_outbreak/mo-project/.binaries/godot/godot_steam_linux.64
-			
-			firefox_tabs=()
-			firefox_tabs[1]="https://www.timeanddate.com/worldclock/personal.html"
-			firefox_tabs[2]="https://freedom-games-testing.codecks.io"
-			
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
 		"cosmic_abyss" | "escape_abyss" | "cosmic" | "abyss" )
 			project_name="Escape From the Cosmic Abyss"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/CursoUdemy/EscapeFromTheCosmicAbyss/
 			godot_project_folder=GameSteam
+			godot_version="35"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://partner.steamgames.com/"
@@ -97,49 +93,110 @@ function project_layout(){
 		"cpp")
 			~/WORK_SSD/i3-manjaro-conf/window_layouts_by_project/CppCourseWindowSetup.sh $dual_monitor
 			;;
-		"alicerce" | "ali")
-			~/WORK_SSD/i3-manjaro-conf/window_layouts_by_project/AlicerceWindowSetup.sh $dual_monitor
-			;;
 		"gdq-arpg")
 			project_name="GDQuest old ActionRPG Course"
 			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/CursosGDQuest/ActionRPG
 			godot_project_folder="03.intro-to-pattern-based-monster-ai/project"
+			godot_version="36"
 			
 			firefox_tabs=()
-			firefox_tabs[1]="https://app.hacknplan.com/p/150905/"
+			firefox_tabs[1]="https://eh-jogos.codecks.io/"
+			firefox_tabs[2]="https://app.hacknplan.com/p/150905/"
 
 			~/WORK_SSD/Backups/i3-manjaro-conf/window_layouts_by_project/ActionRPGCourseGodotProjectSetup.sh $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
 		"karu")
 			project_name="KaRu VN"
 			project_path=~/WORK_SSD/eh_jogos/Trabalhos/MirrorStudios/KaRu/
-			godot_project_folder="karu_project/"
-			godot_version="karu"
+			godot_project_folder="karu_new_repo//"
+			godot_version="41"
 			
 			firefox_tabs=()
 			firefox_tabs[1]="https://trello.com/b/F5HdWf1V/karuv2"
 
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
-		"shadow_ocean")
-			project_name="Shadow Ocean"
-			project_path=~/WORK_SSD/eh_jogos/Trabalhos/ShadowOcean/
-			godot_project_folder="shadow-ocean/"
+		"freela_sh")
+			project_name="Mooses2k - Secret Histories"
+			project_path=~/WORK_SSD/eh_jogos/Trabalhos/Mooses2k/
+			godot_project_folder="secret_histories_repo/"
+			godot_version="43"
 			
 			firefox_tabs=()
-			firefox_tabs[1]="https://www.notion.so/b00c086964644e94a765e8c2cbac7701?v=27dc5f07d4a74563b2dfe18dacbc45a0"
+			firefox_tabs[1]="https://eh-jogos.codecks.io/"
+			firefox_tabs[2]="https://github.com/Mooses2k/SecretHistories"
+			firefox_tabs[3]="https://github.com/users/Mooses2k/projects/1/views/2"
+			
+			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
+			;;
+		"freela_smks")
+			project_name="smks - Tribe of the Accord"
+			project_path=~/WORK_SSD/eh_jogos/Trabalhos/ShaunStone/
+			godot_project_folder="tribe-of-the-accord-game/"
+			godot_version="36"
+			
+			firefox_tabs=()
+			firefox_tabs[1]="https://eh-jogos.codecks.io/"
+			firefox_tabs[2]="https://www.notion.so/035acc952d954814b4dc923dacdc153a?v=58a8255900494dafa69c7d03764960da"
+			firefox_tabs[3]="https://github.com/smks/tribe-of-the-accord-game"
+			firefox_tabs[4]="https://tota-docs.smks.co.uk/"
+			
+			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
+			;;
+		"sokobania")
+			project_name="Sokobania"
+			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/DCSB/
+			godot_project_folder="dungeon_crawler_sokoban/"
+			godot_version="43"
+			
+			firefox_tabs=()
+			firefox_tabs[1]="https://app.hacknplan.com/p/179518/"
 
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
-		"quiver")
-			project_name="Quiver Projects"
-			project_path=~/WORK_SSD/eh_jogos/Trabalhos/Quiver/Templates/BeatemUp/
-			godot_project_folder="template_beat_project/"
-			godot_path=~/WORK_SSD/Godot/40x/Godot_v4.0-alpha13_linux.64
+		"mc_sokoban")
+			project_name="MC Sokoban"
+			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/MechanicallyComplete/Sokoban/
+			godot_project_folder="mcsokban_repo/"
+			godot_version="43"
 			
 			firefox_tabs=()
-			firefox_tabs[1]="https://github.com/orgs/quiver-dev/projects/4/views/2"
-			firefox_tabs[2]="https://app.letsdeel.com/contract/mq2n4rx"
+			firefox_tabs[1]="https://app.hacknplan.com/p/198470/kanban?categoryId=0&boardId=544261"
+			firefox_tabs[2]="https://eh-jogos.codecks.io/"
+
+			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
+			;;
+		"lycaon_gamble")
+			project_name="Lycaon Gamble"
+			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/wasted_time/loto_gamble/
+			godot_project_folder="stupid_project/"
+			
+			firefox_tabs=()
+			# firefox_tabs[1]="https://app.hacknplan.com/p/179518/"
+
+			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
+			;;
+		"gdq-zerohero")
+			project_name="GDQuest Zero to Hero"
+			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/CursosGDQuest/ZeroToHero/
+			godot_project_folder="practices-1.3.1/"
+			godot_version="36"
+			
+			firefox_tabs=()
+			firefox_tabs[1]="https://eh-jogos.codecks.io/"
+			firefox_tabs[2]="https://school.gdquest.com/profile/courses"
+			
+			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
+			;;
+		"gdq-2ds")
+			project_name="GDQuest 2D Secrets"
+			project_path=~/WORK_SSD/eh_jogos/ProjetosGames/CursosGDQuest/2DSecrets/
+			godot_project_folder="tower-defense/"
+			godot_version="36"
+			
+			firefox_tabs=()
+			firefox_tabs[1]="https://eh-jogos.codecks.io/"
+			firefox_tabs[2]="https://school.gdquest.com/profile/courses"
 
 			$generic_godot_layout $project_name $project_path $godot_project_folder $dual_monitor $godot_version $godot_path $firefox_tabs
 			;;
@@ -151,13 +208,13 @@ function project_layout(){
 			echo " - C++ Udemy Course ----------------------------- cpp"
 			echo " - Dungeon Crawler On Rails Shooter ------------- dcors"
 			echo " - Escape From the Cosmic Abyss ----------------- cosmic_abyss | escape_abyss | cosmic | abyss"
-			echo " - Alicerce ------------------------------------- alicerce | ali"
 			echo " - Blender Learning ----------------------------- blender"
-			echo " - Monster Outbreak ----------------------------- monster_outbreak | gm-mo"
 			echo " - GDQuest ARPG Course -------------------------- gdq-arpg"
 			echo " - KaRu VN -------------------------------------- karu"
-			echo " - Shadow Ocean --------------------------------- shadow_ocean"
-			echo " - Quiver Projects ------------------------------ quiver"
+			echo " - Freela TotA ---------------------------------- freela_smks"
+			echo " - Sokobania ------------------------------------ sokobania"
+			echo " - GDQuest Zero2Hero ---------------------------- gdq-zerohero"
+			echo " - GDQuest 2D Secrets --------------------------- gdq-2ds"
 			;;
 	esac
 }

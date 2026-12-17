@@ -1,0 +1,22 @@
+// Place your key bindings in this file to override the defaultsauto
+// F1 > Open Keyboard Shortcuts > on the tab that opens there's a button on the top right to open a json for user shortcuts, paste this there
+[
+    {
+        "key": "ctrl+alt+[Minus]",
+        "command": "workbench.action.navigateBack"
+    },
+    { "key": "ctrl+`", "command": "workbench.action.terminal.focus"},
+    {
+        "key": "ctrl+`",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+v",
+        "command": "-editor.action.clipboardPasteAction"
+    },
+    {
+        "key": "shift+insert",
+        "command": "-editor.action.clipboardPasteAction"
+    }
+]

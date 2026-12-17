@@ -5,6 +5,9 @@ autoload -Uz project_layout
 autoload -Uz make_wallpaper
 autoload -Uz thumbs_board
 
+# Rust Cargo binaries
+path=( ~/.cargo/bin "${path[@]}" )
+
 
 # ADD TO .bashrc
 source ~/.zfunc/godot

@@ -117,7 +117,7 @@ bindsym --whole-window $mod+button2 kill
 # If you wish to use bluetooth and/or you need to use multiple Keyboard
 # layouts, I just copied the original commands here and uncommented them
 exec --no-startup-id blueman-applet
-exec_always --no-startup-id sbxkb
+exec_always --no-startup-id gxkb
 
 # These are stuff I'm replacing, remember to install the software AND comment the original/equivalent lines on the config
 # replacing clipit
@@ -126,9 +126,8 @@ exec xfce4-clipman
 # These are new, remember to install the software
 exec --no-startup-id qbittorrent
 exec --no-startup-id ~/.fehbg
-exec firefox
-exec steam
-
+# exec firefox # disabled this because it was corrupting firefox sessions somehow
+exec spotify
 
 # ----------------------------------------------------------------------------------------
 
@@ -148,7 +147,10 @@ exec steam
 #exec_always xrandr --output HDMI-1-0 --mode 1920x1080 --pos 1920x0 --rotate normal --output eDP-1 --primary --mode 1920x1080 --pos 0x0 --rotate normal --output DP-1-1 --off --output HDMI-1-1 --off --output DP-1-2 --off --output HDMI-1-2 --off --output DP-1-3 --off --output HDMI-1-3 --off
 
 #Dell 21'
-exec_always xrandr --output eDP-1 --mode 1920x1080 --pos 0x0 --rotate normal --output DP-1 --off --output HDMI-1 --off --output DP-2 --off --output HDMI-2 --off --output DP-3 --off --output HDMI-3 --off --output HDMI-1-0 --primary --mode 1920x1080 --pos 1920x0 --rotate normal
+# exec_always xrandr --output eDP-1 --mode 1920x1080 --pos 0x0 --rotate normal --output DP-1 --off --output HDMI-1 --off --output DP-2 --off --output HDMI-2 --off --output DP-3 --off --output HDMI-3 --off --output HDMI-1-0 --primary --mode 1920x1080 --pos 1920x0 --rotate normal
+
+#Dell 21' optimus nvidia
+exec_always xrandr --output HDMI-0 --mode 1920x1080 --pos 1920x0 --rotate normal --output eDP-1-1 --mode 1920x1080 --pos 0x0 --rotate normal --output DP-1-1 --off --output HDMI-1-1 --off --output DP-1-2 --off --output HDMI-1-2 --off --output DP-1-3 --off --output HDMI-1-3 --off
 
 ### Send workspcaes to Monitor
 bindsym $mod+Ctrl+Shift+Left move workspace to output left

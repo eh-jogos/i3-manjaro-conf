@@ -3,7 +3,12 @@ function make_wallpaper(){
 	then 
 		echo "make_wallpaper needs to receive one argument that is the path to the image file"
 	else
-		convert $1 -resize 1920x1080 -gravity center -background black -extent 1920x1080 ~/Pictures/Wallpapers/$1
-		echo "image saved at ~/Pictures/Wallpapers"
+		if [[ -n $2 ]]
+		then
+			magick $1 -resize 1920x1080 -gravity center -background black -extent 1920x1080 ~/Wallpapers/$1$2
+		else
+			magick $1 -resize 1920x1080 -gravity center -background black -extent 1920x1080 ~/Wallpapers/$1
+		fi
+		echo "image saved at ~/Wallpapers"
 	fi
 }

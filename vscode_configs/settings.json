@@ -12,7 +12,7 @@
 	},
     "[cpp]": {
         "editor.insertSpaces": false,
-		"editor.wordBasedSuggestions": false,
+		"editor.wordBasedSuggestions": "off",
 		"editor.suggest.insertMode": "replace",
 		"editor.semanticHighlighting.enabled": true
 	},
@@ -31,4 +31,14 @@
     "editor.renderControlCharacters": true,
     "editor.renderWhitespace": "all",
     "editor.trimAutoWhitespace": false,
+	"terminal.integrated.defaultProfile.linux": "zsh",
+	"terminal.integrated.profiles.linux": {
+		"zsh": {
+			"path": "/usr/bin/zsh",
+			"args": ["-l", "-i"]
+		}
+	},
+	"gitlens.hovers.currentLine.over": "line",
+	"git-graph.dialog.rebase.ignoreDate": false,
+	"git.suggestSmartCommit": false,
 }

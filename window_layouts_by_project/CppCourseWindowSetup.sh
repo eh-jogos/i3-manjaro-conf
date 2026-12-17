@@ -32,8 +32,8 @@ fi
 # PATHS
 WORKFLOWY=/opt/WorkFlowy-x86_64.AppImage
 CPP_COURSE_FOLDER=~/WORK_SSD/eh_jogos/ProjetosCode/UdemyCppCourse/CppCourseVSC/
-MONITOR_LEFT=eDP-1
-MONITOR_RIGHT=HDMI-1-0
+MONITOR_LEFT=eDP-1-1
+MONITOR_RIGHT=HDMI-0
 CURRENT_WORKSPACE="$(i3-msg -t get_workspaces | jq '.[] | select(.focused == true)' | jq .name)"
 
 # Script Body
@@ -46,8 +46,8 @@ sleep 1
 i3-msg layout stacking
 firefox --new-window https://www.udemy.com/course/beginning-c-plus-plus-programming/learn/
 sleep 3
-firefox --new-tab https://pomodoro-tracker.com/
 firefox --new-tab https://docs.google.com/spreadsheets/d/19_iyG9zCOMS5qulOZZat9M77d7LG3O28ZfQ_hPQWvzQ/edit#gid=1683392473
+firefox --new-tab https://docs.google.com/spreadsheets/d/16fQE6qVNAVEp7U8TZbMqCUARHXGMOXnSQvWA_g4hZrw/edit#gid=0
 if [ $DUAL_MONITORS = "true" ]
 then
     i3-msg move workspace to output $MONITOR_LEFT
